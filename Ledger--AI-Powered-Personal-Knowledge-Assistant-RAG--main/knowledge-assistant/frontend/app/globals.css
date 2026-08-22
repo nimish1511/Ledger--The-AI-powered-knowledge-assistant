@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-paper text-ink dark:bg-dark-bg dark:text-paper antialiased;
+  }
+
+  /* Visible keyboard focus everywhere — never suppressed for aesthetics. */
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-brass;
+  }
+
+  ::selection {
+    background-color: theme("colors.brass.light");
+  }
+}
+
+@layer utilities {
+  .ledger-number {
+    @apply font-mono text-xs tabular-nums text-ink-faint;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
