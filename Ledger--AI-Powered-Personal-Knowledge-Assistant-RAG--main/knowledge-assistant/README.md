@@ -10,6 +10,7 @@ Built to demonstrate: hybrid retrieval-augmented generation, a cross-encoder rer
 
 ---
 
+
 ## Architecture at a glance
 
 ```
